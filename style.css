@@ -1,0 +1,21 @@
+.w{
+color: rgb(0, 0, 0);
+background-color: rgb(8, 168, 30);
+text-align: center;
+}
+.t{
+color: darkgreen;
+}
+.g{
+color: black;
+background-color: darkgreen;
+}
+.h{
+color: darkgreen;
+background-color: black;
+}
+.k{
+color: brown;
+background-color: darkgreen;
+text-align: center;
+}
